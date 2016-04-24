@@ -54,12 +54,14 @@ and at the bottom of that table will be the totals. [Phase 1]
 
 ### As a guest user, I want to sign up so that I am authenticated as either a manager or admin. 
 1. [Phase 0: basic sign-up—automatic confirmation 
+    
     _Comment:  Manager sign-up Done._
+
 2.  admin confirmation in Phase 1.]
 **Question: what will the relationship between a manager and admin be? Enum or should admin be a separate Model? I lean to Enum**
 
 ### As a guest user, I want to log in as a manager or admin if authorized so that I can do the things a manager or admin is authorized to do. [Phase 0]
-     _Comment:  sign in for Manager: Done._
+_Comment:  sign in for Manager: Done._
 
 **[Technical Tasks:**
 **- Create a Session.**
