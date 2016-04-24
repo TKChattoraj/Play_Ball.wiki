@@ -1,10 +1,6 @@
 # Welcome to the Play_Ball wiki!
 
-cabl_wireframes.pdf
-
-User format:
-
-As a user type, I want to action so I can reason.
+This page shows the working user stories for this site:  
 
 ### As a guest user, I want to initially see
 1.  home page showing [Phase 0: skeleton view showing feature locations and important announcement field.]
