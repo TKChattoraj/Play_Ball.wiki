@@ -4,8 +4,15 @@ This page shows the working user stories for this site:
 
 ### As a guest user, I want to initially see
 1.  home page showing [Phase 0: skeleton view showing feature locations and important announcement field.]
+
+      _Comment:  Done.  Note:  moved the "Important Announcement Field to a later phase_
+
+
 1.  general league info—including a pithy statement about who we are [Phase 1]
-1.  important announcement field [Phase 0]
+
+      _Comment:  See footnote quotes for various quotes to cycle through_
+
+1.  important announcement field [Phase 2]
 1.  Current standings [Phase 1]
       with a link to each each Team’s show page [Phase 1]
 1.  Current league leaders in certain categories [lower priority] [Phase 2]
@@ -19,9 +26,12 @@ This page shows the working user stories for this site:
 
 ### As a guest user, I want to see any Team’s show page which displays
 1.  [Phase 0: skeleton view showing feature locations and Notes/Announcements]
+     _Comment: Notes/Announcement field done_
+
 1.  Team Name/Logo [Phase 2]
 1.  Manager [Phase 1]
 1.  Notes/Announcements [Phase 0]
+     _Comment:  Done._
 1.  Win/Loss Record [Phase 1]
 1.  Next Game Info: Where, When, vs who [Phase 1]
 1.  Table of Players with season statistics [Phase 1]with the players name as a link to the Player Show page
@@ -44,10 +54,12 @@ and at the bottom of that table will be the totals. [Phase 1]
 
 ### As a guest user, I want to sign up so that I am authenticated as either a manager or admin. 
 1. [Phase 0: basic sign-up—automatic confirmation 
+    _Comment:  Manager sign-up Done._
 2.  admin confirmation in Phase 1.]
 **Question: what will the relationship between a manager and admin be? Enum or should admin be a separate Model? I lean to Enum**
 
 ### As a guest user, I want to log in as a manager or admin if authorized so that I can do the things a manager or admin is authorized to do. [Phase 0]
+     _Comment:  sign in for Manager: Done._
 
 **[Technical Tasks:**
 **- Create a Session.**
@@ -81,6 +93,7 @@ and at the bottom of that table will be the totals. [Phase 1]
 **]**
 
 ### As a manager user, I want to send a text from my phone so that the message appears on the site under my team’s Notes/Announcement’s section. [Phase 0]
+     _Comment:  Done!_
 **[Technical Tasks:**
 **Figure out twilio [dont’ really know what is needed here]**
 **Want to send texts to a Teams Notes/Announcement text field—append/prepend the comments from the latest game and whatever else the manager includes either on-line or via text. Remove announcements if stale—older than a day or two—retaining recap of last game.**
@@ -90,7 +103,8 @@ and at the bottom of that table will be the totals. [Phase 1]
 _This is a later phase because it would require that players sign in so that he can create scouting reports only for his team._
 
 ### As a manager user or player, I want to see the scouting reports created by my Team only so that I can prepare. _This is a later phase because it would require a player to sign-in so that he can see only those scouting reports created by his team._
-### As a manager user I want to do all those things that a guest user can do so that I can see info/stats about other Teams/Players [Phase 0]
+### As a manager user I want to do all those things that a guest user can do so that I can see info/stats about other Teams/Players [Phase 0].
+     _Comment:  Done._
 
 **[Technical Task:**
 **perform through Pundit**
