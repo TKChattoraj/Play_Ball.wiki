@@ -73,7 +73,7 @@ _Comment:  sign in for Manager: Done._
 1.  CRUD a GameHittingStats for a Player so that hitting stats for each player for each game are tracked. [Phase 1] 
 1.  CRUD a GamePitchingStats for a pitcher Player so that pitching stats for each player for each game are tracked.[Phase 1] 
 1.  Update a Game with the score and win/loss so that so that the status of each game is known and team records/standings can be complied. [Phase 1] 
-1.  Create Notes about each Game that my team plays so that notable items for each game are tracked.[Phase 1]
+1.  Create Summary (as contrasted with Notes) about each Game that my team plays so that notable items for each game are tracked.[Phase 1]
 **[Technical Tasks:**
 
 **Create User Model—using Devise—confirmable**
