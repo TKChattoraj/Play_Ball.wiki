@@ -81,16 +81,16 @@ _Comment:  sign in for Manager: Done._
 **if manager then validate team—has one team**
 **becoming confirmed requires admin to “manually” agree**
 **Create Player Model**
-**name, birthdate, height, weight, bats, throws, pic**
+**name, birthdate, bats, throws, pos-P, C, 1b, 2b, 3b, SS, OF**
 **belongs_to a Team**
 **has_many games_stats**
-**(hitting totals: ab, h, 2, 3, hr, rbi, r, sb, bb, k, plate appearance, hb, ave, slg%)**
-**(pitching: innings, runs, earned runs, ks, bb, hb, w, l, era)**
-**Create GameStats Model [lower priority]**
+**(hitting totals: ave, h, ab, rbi, r g, pa, bb, 1b, 2b, 3b, hr, k sf, sb, err, hb, sb, cs, slg, ob% **
+**(pitching: w, l, era, ip, r, er, g, gs, cg, sv, bf, bb, h, 1b, 2b, 3b, hr, k, wp, hb, bk, sb, cs, pf)**
+**Create GameStats Model [lower priority]--immediately after a GameStats object is created--recalculate the hitting/pitching totals**
 **belongs to a player**
 **belongs to a game**
-**(hitting totals: ab, h, 2, 3, hr, rbi, r, sb, bb, k, plate appearance, hb)**
-**(pitching: innings, runs, earned runs, ks, bb, hb, w, l)**
+**(hitting totals: ab, h, 1b, 2b, 3b, hr, rbi, r, sb, bb, k, pa, hb)**
+**(pitching: w, l, ip, r, er, gs, cg, sv, bf, bb, h, 1b, 2b, 3b, hr, k, wp, hb, bk, sb, cs)**
 
 **]**
 
